@@ -1,0 +1,18 @@
+# ==== Sentinel RBA · Registro de auditoría de seguridad · 2026-11-04 ====
+# Formato: [timestamp] [nivel] [evento] user=… ip=… | detalle
+[2026-11-04 23:06:49.108] [INFO    ] [SYSTEM_START      ] user=system       ip=127.0.0.1        | Usuarios demo creados en C:\Users\Franco\IdeaProjects\Software _Proyecto_1\data\users.db · 5 cuentas · MFA≥30, bloqueo≥75, maxFallos=5, bloqueo=15min, sesión=30min
+[2026-11-04 23:09:36.221] [INFO    ] [LOGIN_ATTEMPT     ] user=franco       ip=190.12.45.10     | Dispositivo: Windows 11 · Chrome 130 · Lima, Perú  ·  Residencial  ·  Movistar Perú (hogar)
+[2026-11-04 23:09:36.242] [INFO    ] [RISK_EVALUATED    ] user=franco       ip=190.12.45.10     | score=0/100 · nivel=Bajo · decisión=Permitir acceso · [sin factores de riesgo]
+[2026-11-04 23:09:36.252] [INFO    ] [SESSION_CREATED   ] user=franco       ip=190.12.45.10     | token=8bc33d8752…614648 · expira 23:39:36
+[2026-11-04 23:09:36.255] [INFO    ] [LOGIN_SUCCESS     ] user=franco       ip=190.12.45.10     | Acceso concedido · riesgo 0/100 · Lima, Perú
+[2026-11-04 23:09:58.458] [INFO    ] [LOGIN_ATTEMPT     ] user=franco       ip=190.12.45.10     | Dispositivo: Windows 11 · Chrome 130 · Lima, Perú  ·  Residencial  ·  Movistar Perú (hogar)
+[2026-11-04 23:09:58.459] [INFO    ] [RISK_EVALUATED    ] user=franco       ip=190.12.45.10     | score=0/100 · nivel=Bajo · decisión=Permitir acceso · [sin factores de riesgo]
+[2026-11-04 23:09:58.463] [WARN    ] [LOGIN_FAILED      ] user=franco       ip=190.12.45.10     | Contraseña incorrecta (1/5)
+[2026-11-04 23:10:05.048] [INFO    ] [LOGIN_ATTEMPT     ] user=franco       ip=190.12.45.10     | Dispositivo: Windows 11 · Chrome 130 · Lima, Perú  ·  Residencial  ·  Movistar Perú (hogar) · hora simulada 03:17
+[2026-11-04 23:10:05.049] [WARN    ] [RISK_EVALUATED    ] user=franco       ip=190.12.45.10     | score=40/100 · nivel=Medio · decisión=Solicitar MFA · [FAILED_ATTEMPTS+10, UNUSUAL_HOUR+30]
+[2026-11-04 23:10:05.052] [WARN    ] [LOGIN_FAILED      ] user=franco       ip=190.12.45.10     | Contraseña incorrecta (2/5)
+[2026-11-04 23:10:51.167] [INFO    ] [LOGIN_ATTEMPT     ] user=franco       ip=88.27.14.201     | Dispositivo: Windows 11 · Chrome 130 · Madrid, España  ·  Residencial  ·  Telefónica España · hora simulada 03:17
+[2026-11-04 23:10:51.171] [CRITICAL] [RISK_EVALUATED    ] user=franco       ip=88.27.14.201     | score=100/100 · nivel=Crítico · decisión=Bloquear acceso · [FAILED_ATTEMPTS+20, NEW_IP+15, NEW_COUNTRY+20, IMPOSSIBLE_TRAVEL+40, UNUSUAL_HOUR+30]
+[2026-11-04 23:10:51.173] [CRITICAL] [ACCESS_BLOCKED    ] user=franco       ip=88.27.14.201     | Riesgo 100/100 y contraseña incorrecta
+[2026-11-04 23:10:51.174] [WARN    ] [LOGIN_FAILED      ] user=franco       ip=88.27.14.201     | Contraseña incorrecta (3/5)
+[2026-11-04 23:39:37.044] [INFO    ] [SESSION_EXPIRED   ] user=franco       ip=190.12.45.10     | token=8bc33d8752…614648 · expiró por inactividad

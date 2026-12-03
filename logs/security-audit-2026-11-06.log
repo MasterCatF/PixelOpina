@@ -1,0 +1,3 @@
+# ==== Sentinel RBA · Registro de auditoría de seguridad · 2026-11-06 ====
+# Formato: [timestamp] [nivel] [evento] user=… ip=… | detalle
+[2026-11-06 10:16:26.091] [INFO    ] [SYSTEM_STOP       ] user=system       ip=127.0.0.1        | Cierre de la aplicación · 0 sesión(es) activas descartadas

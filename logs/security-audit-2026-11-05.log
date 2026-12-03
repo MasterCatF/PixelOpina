@@ -1,0 +1,6 @@
+# ==== Sentinel RBA · Registro de auditoría de seguridad · 2026-11-05 ====
+# Formato: [timestamp] [nivel] [evento] user=… ip=… | detalle
+[2026-11-05 00:22:11.854] [INFO    ] [SYSTEM_STOP       ] user=system       ip=127.0.0.1        | Cierre de la aplicación · 0 sesión(es) activas descartadas
+[2026-11-05 19:07:25.856] [INFO    ] [SYSTEM_START      ] user=system       ip=127.0.0.1        | Usuarios cargados de C:\Users\Franco\IdeaProjects\Software _Proyecto_1\data\users.db · 5 cuentas · MFA≥30, bloqueo≥75, maxFallos=5, bloqueo=15min, sesión=30min
+[2026-11-05 19:14:18.391] [INFO    ] [SYSTEM_STOP       ] user=system       ip=127.0.0.1        | Cierre de la aplicación · 0 sesión(es) activas descartadas
+[2026-11-05 19:32:34.986] [INFO    ] [SYSTEM_START      ] user=system       ip=127.0.0.1        | Usuarios cargados de C:\Users\Franco\IdeaProjects\Software _Proyecto_1\data\users.db · 5 cuentas · MFA≥30, bloqueo≥75, maxFallos=5, bloqueo=15min, sesión=30min
