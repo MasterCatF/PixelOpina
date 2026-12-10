@@ -1,7 +1,0 @@
-# Sentinel RBA - almacén de credenciales (las contraseñas NUNCA se guardan en texto plano)
-# usuario|nombre|rol|salt(Base64)|hash SHA-256(hex)|iteraciones|creado|bloqueadoHasta|ultimoAcceso|ultimaIp|fallos
-admin|Administrador del Sistema|ADMIN|ewBXKssOm2Jd8j5Auy4J7g==|334b15089f2ec9d89d87fe14d9c671af0dd7156a58722a78ca6f69a114ad87ca|10000|2026-10-05T23:06:49.038377300|-|-|-|0
-franco|Franco|USER|Ze3sHJ/FTXtbhluIpPFdTQ==|a25c9668f5703937cbdd39ff419f03fae93a9c0f15de91a3a4001e8257751376|10000|2026-10-05T23:06:49.007374|-|2026-11-04T23:09:36.245305700|190.12.45.10|3
-invitado|Cuenta Invitado|USER|WZvTYL45C19kthJWltHvHA==|6465264ef57118b7c6d2ab9ad115346027cbf1226c9ebaa5c8d6cf6bf16f9cce|10000|2026-10-05T23:06:49.078913500|-|-|-|0
-jperez|Juan Pérez|USER|OXVFTrO4a/qnfMx9YQ0Dww==|297dac79aa8779b0bc8c2c4c40f74bcceaa573a0cfabe7d701d8630096aa48ce|10000|2026-10-05T23:06:49.073912700|-|-|-|0
-maria|María Torres|ANALYST|ME1wlFkjM0a1NBaaZlDDPQ==|c877a741ffa0fb00e8f141358edfa60898749ad743a9cd24b8045dbcc2e5f2db|10000|2026-10-05T23:06:49.066912200|-|-|-|0
