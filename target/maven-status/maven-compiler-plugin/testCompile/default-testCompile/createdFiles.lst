@@ -1,0 +1,6 @@
+pe\edu\uni\pixelopina\herramientas\GeneradorCapturas.class
+pe\edu\uni\pixelopina\servicio\ValidadorTest.class
+pe\edu\uni\pixelopina\servicio\FiltroLenguajeTest.class
+pe\edu\uni\pixelopina\seguridad\PasswordHasherTest.class
+pe\edu\uni\pixelopina\servicio\AnalizadorSentimientoTest.class
+pe\edu\uni\pixelopina\servicio\ServiciosConMemoriaTest.class
