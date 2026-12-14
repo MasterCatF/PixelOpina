@@ -1,0 +1,8 @@
+# Copia este archivo como db.properties (en la raíz del proyecto o en src/main/resources)
+# y completa tus datos. db.properties está en .gitignore: NO lo subas a GitHub.
+db.url=jdbc:sqlserver://localhost:1433;databaseName=RESENAS_JUEGOS;encrypt=true;trustServerCertificate=true
+db.usuario=pixelopina_app
+db.clave=PON_TU_CLAVE
+db.pool.max=5
+db.timeout.ms=3000
+# db.modo=demo   -> fuerza el modo demo con datos en memoria (sin SQL Server)
